@@ -1,7 +1,7 @@
 (eval-when (:compile-toplevel :load-toplevel :execute)
   (pushnew :fast-io *features*))
 
-#+(or sbcl ccl cmucl ecl lispworks allegro)
+#+(or sbcl ccl cmucl ecl lispworks allegro miser)
 (eval-when (:compile-toplevel :load-toplevel :execute)
   (pushnew :fast-io-sv *features*))
 
